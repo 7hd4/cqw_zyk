@@ -1,16 +1,56 @@
 [
   {
     "id": 1,
-    "title": "测试文件 1",
-    "summary": "这是第一份文件内容",
-    "image": "https://picsum.photos/seed/1/600/340",
-    "content": "详细内容在这里..."
+    "title": "🌿 夏季产品运营活动策划",
+    "summary": "面向年轻用户的夏季促销活动方案，包含线上传播、线下快闪和社交媒体互动。",
+    "image": "https://picsum.photos/seed/summer/600/340",
+    "date": "2026-07-20",
+    "tags": ["运营", "活动"],
+    "content": "<p><strong>活动主题：</strong>「夏日灵感集」—— 发现生活中的小确幸。</p><p>本次活动聚焦 18–30 岁年轻群体，通过 <strong>「线上话题挑战」</strong> 与 <strong>「线下快闪体验」</strong> 双线联动，打造沉浸式夏日场景。</p><img src=\"https://picsum.photos/seed/event1/640/360\" alt=\"活动主视觉\" /><p><strong>核心玩法：</strong></p><ul style=\"padding-left:20px;margin-bottom:16px;\"><li>📱 小红书 / 抖音 发布 #夏日灵感集# 话题，抽奖送限定周边；</li><li>🏖️ 全国 6 城快闪店，提供夏日特饮 + 拍照打卡装置；</li><li>🎁 线上任务积分兑换品牌联名礼盒。</li></ul><div class=\"image-row\"><img src=\"https://picsum.photos/seed/event2/300/200\" alt=\"快闪店效果\" /><img src=\"https://picsum.photos/seed/event3/300/200\" alt=\"周边产品\" /></div><p>预计覆盖曝光量 500w+，参与人数 3w+，已联动 12 个品牌合作。</p>"
   },
   {
     "id": 2,
-    "title": "测试文件 2",
-    "summary": "这是第二份文件内容",
-    "image": "https://picsum.photos/seed/2/600/340",
-    "content": "另一段详细内容..."
+    "title": "📊 用户调研报告 · 2026 Q2",
+    "summary": "基于 2000+ 份问卷和 30 场深度访谈，总结用户需求与产品改进方向。",
+    "image": "https://picsum.photos/seed/research/600/340",
+    "date": "2026-07-05",
+    "tags": ["调研", "数据"],
+    "content": "<p><strong>调研背景：</strong>Q2 季度共收集有效问卷 2,347 份，完成 30 场 1v1 深度访谈，覆盖核心用户与潜在用户。</p><img src=\"https://picsum.photos/seed/chart1/640/320\" alt=\"数据图表\" /><p><strong>关键发现：</strong></p><ul style=\"padding-left:20px;margin-bottom:16px;\"><li>📈 用户对「个性化推荐」满意度下降 12%，主要原因是内容不够精准；</li><li>💡 73% 的用户希望增加「夜间模式」和「字体大小调节」；</li><li>🔍 搜索功能的使用率提升 28%，但搜索结果的相关性有待优化。</li></ul><img src=\"https://picsum.photos/seed/chart2/640/280\" alt=\"用户画像\" /><p>基于以上洞察，产品团队已启动「搜索体验升级」和「个性化算法优化」两个专项。</p>"
+  },
+  {
+    "id": 3,
+    "title": "🎨 UI 设计规范 · 2026 版",
+    "summary": "涵盖色彩系统、字体排版、组件库、动效原则，统一全平台设计语言。",
+    "image": "https://picsum.photos/seed/design/600/340",
+    "date": "2026-06-28",
+    "tags": ["设计", "规范"],
+    "content": "<p><strong>设计原则：</strong>清晰、高效、温暖。以用户为中心，保持视觉一致性。</p><p><strong>色彩系统：</strong></p><ul style=\"padding-left:20px;margin-bottom:16px;\"><li>🔵 主色：<code style=\"background:#eef2ff;padding:2px 10px;border-radius:6px;\">#2563EB</code> (品牌蓝)</li><li>🟣 辅助色：<code style=\"background:#f5f3ff;padding:2px 10px;border-radius:6px;\">#7C3AED</code> (紫)</li><li>⚪ 中性色：从 <code>#F8FAFC</code> 到 <code>#0F172A</code> 共 10 阶</li></ul><img src=\"https://picsum.photos/seed/palette/640/300\" alt=\"色板展示\" /><p><strong>字体排版：</strong>使用 Inter 字体，字号层级为 12/14/16/20/24/32px，行高比例 1.6。</p><div class=\"image-row\"><img src=\"https://picsum.photos/seed/component1/300/200\" alt=\"按钮组件\" /><img src=\"https://picsum.photos/seed/component2/300/200\" alt=\"卡片组件\" /></div><p>新规范已在 3 个产品线落地，设计评审效率提升 40%。</p>"
+  },
+  {
+    "id": 4,
+    "title": "🚀 技术架构演进方案",
+    "summary": "从单体应用迁移到微服务 + 事件驱动架构，提升系统可扩展性与稳定性。",
+    "image": "https://picsum.photos/seed/arch/600/340",
+    "date": "2026-07-15",
+    "tags": ["技术", "架构"],
+    "content": "<p><strong>现状：</strong>现有单体应用部署于 8 台服务器，日均请求量约 120w，高峰期 CPU 使用率超过 85%。</p><img src=\"https://picsum.photos/seed/arch1/640/340\" alt=\"当前架构图\" /><p><strong>目标架构：</strong>采用 Spring Cloud + Kafka 事件驱动，拆分用户、订单、商品、通知四大域。</p><ul style=\"padding-left:20px;margin-bottom:16px;\"><li>🧩 各域独立部署，通过 API Gateway 统一入口；</li><li>📨 使用 Kafka 处理异步事件（订单状态变更、库存同步等）；</li><li>📊 引入 Prometheus + Grafana 监控大盘。</li></ul><img src=\"https://picsum.photos/seed/arch2/640/300\" alt=\"目标架构图\" /><p>预计 Q3 完成核心域拆分，Q4 全量切换。预估单机 QPS 提升 3 倍，可用性达到 99.99%。</p>"
+  },
+  {
+    "id": 5,
+    "title": "📝 产品需求文档 · 搜索升级",
+    "summary": "重构搜索体验，支持模糊匹配、多字段筛选、搜索结果高亮和智能联想。",
+    "image": "https://picsum.photos/seed/search/600/340",
+    "date": "2026-07-22",
+    "tags": ["产品", "需求"],
+    "content": "<p><strong>背景：</strong>当前搜索功能仅支持标题精确匹配，用户反馈找不到内容，搜索转化率偏低。</p><p><strong>核心需求：</strong></p><ul style=\"padding-left:20px;margin-bottom:16px;\"><li>🔎 支持标题 + 正文全文检索（模糊匹配）；</li><li>🏷️ 多维度筛选：类型、日期、标签；</li><li>✨ 搜索结果中高亮关键词；</li><li>💡 输入联想（基于热门搜索词）。</li></ul><img src=\"https://picsum.photos/seed/searchui/640/360\" alt=\"搜索界面原型\" /><p><strong>技术方案：</strong>后端使用 Elasticsearch 7.x，前端采用 React + 虚拟列表，预计搜索响应时间 &lt; 200ms。</p><div class=\"image-row\"><img src=\"https://picsum.photos/seed/search1/280/180\" alt=\"联想效果\" /><img src=\"https://picsum.photos/seed/search2/280/180\" alt=\"高亮效果\" /></div><p>已进入开发阶段，计划 8 月中旬上线。</p>"
+  },
+  {
+    "id": 6,
+    "title": "📈 年度品牌视觉升级提案",
+    "summary": "品牌形象全面焕新，包括 Logo、VI 系统、包装设计及数字媒体应用。",
+    "image": "https://picsum.photos/seed/brand/600/340",
+    "date": "2026-06-10",
+    "tags": ["品牌", "视觉"],
+    "content": "<p><strong>设计理念：</strong>「自然 · 连接 · 生长」—— 从自然中汲取灵感，建立品牌与用户之间的情感连接。</p><img src=\"https://picsum.photos/seed/brand1/640/360\" alt=\"新Logo设计\" /><p><strong>视觉升级要点：</strong></p><ul style=\"padding-left:20px;margin-bottom:16px;\"><li>🎨 Logo 由图形 + 无衬线字体组成，图形寓意「生长的种子」；</li><li>🌿 主色调整为「森绿」<code style=\"background:#ecfdf5;padding:2px 10px;border-radius:6px;\">#059669</code> + 暖米色 <code style=\"background:#fffbeb;padding:2px 10px;border-radius:6px;\">#FCD34D</code>；</li><li>📦 包装采用环保材质，统一视觉符号；</li><li>📱 数字端适配暗色模式，保持品牌辨识度。</li></ul><div class=\"image-row\"><img src=\"https://picsum.photos/seed/brand2/300/200\" alt=\"包装效果\" /><img src=\"https://picsum.photos/seed/brand3/300/200\" alt=\"应用场景\" /></div><p>新视觉已通过内部评审，预计 8 月正式对外发布。</p>"
   }
 ]
